@@ -1,0 +1,12 @@
+# Datasets and large files
+*.bz2
+*.csv
+data/*
+!data/.gitkeep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
